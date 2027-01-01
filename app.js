@@ -1,5 +1,5 @@
 // ===== הגדרות כלליות - ערכו כאן =====
-const WHATSAPP_URL = 'https://chat.whatsapp.com/REPLACE_WITH_YOUR_INVITE';
+const WHATSAPP_URL = ''; // כשיהיה קישור לקבוצה, הדביקו אותו כאן והכפתורים יופיעו אוטומטית
 const CURRENCY = '₪';
 
 const CATEGORIES = [
@@ -182,8 +182,13 @@ document.addEventListener('click', async (e) => {
 });
 
 // ----- אתחול -----
-$('waBtn').href = WHATSAPP_URL;
-$('footerWa').href = WHATSAPP_URL;
+if (WHATSAPP_URL) {
+  $('waBtn').href = WHATSAPP_URL;
+  $('footerWa').href = WHATSAPP_URL;
+} else {
+  $('waBtn').hidden = true;
+  $('footerWa').parentElement.hidden = true;
+}
 $('year').textContent = new Date().getFullYear();
 
 fetch('deals.json', { cache: 'no-cache' })
