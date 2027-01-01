@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 96" width="340" height="96" role="img" aria-label="קופונט דיל">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff8a00"/>
+      <stop offset="1" stop-color="#e62e2e"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="340" height="96" rx="22" fill="url(#g)"/>
+  <g transform="translate(18,16)">
+    <rect x="0" y="0" width="64" height="64" rx="12" fill="#ffffff"/>
+    <circle cx="0" cy="32" r="9" fill="#f0542a"/>
+    <circle cx="64" cy="32" r="9" fill="#f0542a"/>
+    <line x1="46" y1="8" x2="46" y2="56" stroke="#f0542a" stroke-width="2" stroke-dasharray="4 4"/>
+    <text x="26" y="46" text-anchor="middle" font-family="Heebo, Arial, sans-serif" font-size="32" font-weight="900" fill="#e62e2e">%</text>
+  </g>
+  <text x="100" y="42" font-family="Heebo, Arial, sans-serif" font-size="34" font-weight="900" fill="#ffffff">קופונט</text>
+  <text x="100" y="80" font-family="Heebo, Arial, sans-serif" font-size="34" font-weight="900" fill="#ffe066">דיל</text>
+</svg>
