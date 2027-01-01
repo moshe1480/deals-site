@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang='he' dir='rtl'>
+<head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+<title>דילים ומבצעים מאליאקספרס</title>
+<meta name='description' content='אתר דילים ומבצעים מאליאקספרס - מוצרים מומלצים, קופונים והנחות חמות בכל יום'>
+<link rel='preconnect' href='https://fonts.googleapis.com'>
+<link rel='preconnect' href='https://fonts.gstatic.com' crossorigin>
+<link href='https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;900&display=swap' rel='stylesheet'>
+<link rel='stylesheet' href='style.css'>
+</head>
+<body>
+
+<header class='site-header'>
+  <div class='container top-bar'>
+    <a href='#' class='logo'>🛍️ דילים<b>IL</b></a>
+    <a class='wa-btn' id='waBtn' href='#' target='_blank' rel='noopener noreferrer'>הצטרפו לקבוצת הוואטסאפ</a>
+  </div>
+  <div class='container'>
+    <form class='search' id='searchForm' role='search'>
+      <input type='search' id='searchInput' placeholder='מה מחפשים? למשל: מטען, שעון, מטבח...' aria-label='חיפוש'>
+      <button type='submit'>חיפוש</button>
+    </form>
+  </div>
+</header>
+
+<section class='hero'>
+  <div class='container hero-inner'>
+    <div class='hero-text'>
+      <span class='pill'>🔥 דיל היום</span>
+      <h1 id='heroTitle'>טוען דיל...</h1>
+      <p id='heroDesc'></p>
+      <a id='heroBtn' class='btn btn-primary' href='#' target='_blank' rel='noopener noreferrer nofollow'>למעבר לאליאקספרס</a>
+    </div>
+    <div class='hero-media'>
+      <div class='discount-tag' id='heroDiscount'>-0%</div>
+      <img id='heroImg' src='' alt=''>
+    </div>
+  </div>
+</section>
+
+<nav class='categories container' id='categories' aria-label='קטגוריות'></nav>
+
+<main class='container'>
+  <section class='block'>
+    <h2>🔥 הדילים הכי חמים השבוע</h2>
+    <div class='row' id='hotRow'></div>
+  </section>
+
+  <section class='block flash'>
+    <h2>⚡ מבצעי בזק / קופונים שווים</h2>
+    <div class='row' id='flashRow'></div>
+  </section>
+
+  <section class='block'>
+    <div class='grid-head'>
+      <h2>כל הדילים</h2>
+      <select id='sortSelect' aria-label='מיון'>
+        <option value='new'>חדשים</option>
+        <option value='discount'>הנחה גבוהה</option>
+        <option value='price'>מחיר נמוך</option>
+      </select>
+    </div>
+    <p class='count' id='count'></p>
+    <div class='grid' id='grid'></div>
+  </section>
+</main>
+
+<footer class='site-footer'>
+  <div class='container'>
+    <p><strong>גילוי נאות:</strong> באתר זה מופיעים קישורי שותפים. אם תבצעו רכישה דרך הקישורים, ייתכן שנקבל עמלה ללא עלות נוספת עבורכם. המחירים, המלאי והקופונים עשויים להשתנות בכל רגע - יש לבדוק את המחיר הסופי באתר אליאקספרס לפני הרכישה.</p>
+    <p><a id='footerWa' href='#' target='_blank' rel='noopener noreferrer'>הצטרפו לקבוצת הוואטסאפ שלנו</a> · © <span id='year'></span></p>
+  </div>
+</footer>
+
+<div class='toast' id='toast' role='status' aria-live='polite'></div>
+<script src='app.js'></script>
+</body>
+</html>
